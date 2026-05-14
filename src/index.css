@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/*
+ * Tell Tailwind v4 to scan the installed remote modules so it generates every
+ * utility class they use. The v3 equivalent was tailwind.config.js -> content.
+ *
+ * Each `mfe-*` package ships both `src/` (per its "files" field) and `dist/`
+ * (built by the `prepare` script during npm install). We point at both:
+ *   - src is the source of truth for class strings
+ *   - dist is what actually gets imported by the bundler
+ */
+@source "../node_modules/mfe-header/src";
+@source "../node_modules/mfe-header/dist";
+@source "../node_modules/mfe-dashboard/src";
+@source "../node_modules/mfe-dashboard/dist";
+@source "../node_modules/mfe-profile/src";
+@source "../node_modules/mfe-profile/dist";
