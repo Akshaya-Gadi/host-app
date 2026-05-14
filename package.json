@@ -12,9 +12,9 @@
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "mfe-header": "github:your-org/mfe-header",
-    "mfe-dashboard": "github:your-org/mfe-dashboard",
-    "mfe-profile": "github:your-org/mfe-profile"
+    "mfe-header": "github:Akshaya-Gadi/mfe-header",
+    "mfe-dashboard": "github:Akshaya-Gadi/mfe-dashboard",
+    "mfe-profile": "github:Akshaya-Gadi/mfe-profile"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
